@@ -1,0 +1,12 @@
+# Binaries
+*.exe
+*.out
+
+# Go modules
+vendor/
+
+# Env files
+.env
+
+# Logs
+*.log
